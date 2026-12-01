@@ -1,6 +1,6 @@
 I'm Simon, a CS student at UW–Madison. I like building things, data, and climbing.
 
-I built and launched [Shotz](https://apps.apple.com/us/app/shotz-glp-1-dose-tracker/id6764775464), an iPhone app people used to log GLP-1 injections and set dose reminders. I've since moved on to other projects. In past internships, I built reporting pipelines and analyzed transaction data.
+I built and launched [Shotz](https://apps.apple.com/us/app/shotz-glp-1-dose-tracker/id6764775464), an iPhone app people used to log GLP-1 injections and set dose reminders.
 
 **A few things I've built**
 
