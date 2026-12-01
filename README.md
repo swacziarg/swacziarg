@@ -2,7 +2,7 @@ I'm Simon, a CS student at UW–Madison. I like building things, data, and climb
 
 **A few things I've built**
 
-- I built [Shotz](https://shotzapp.app/), an iPhone app for tracking GLP-1 injections. I wrote the backend that kept people's dose histories in sync and let them restore access to paid subscriptions.
+- I built [Shotz](https://shotzapp.app/), an iPhone app for tracking GLP-1 injections. What started as a fun project became a small business with nearly 150 users and a backend I built and maintained myself. That meant taking responsibility for sensitive health data, user privacy, and paid subscriptions.
 - [Trace](https://github.com/swacziarg/trace-grid-memory) is a browser game inspired by how grid cells encode location. Walk a route through a maze, then use landmarks and simulated neural firing patterns to retrace it after the board rotates. [Play Trace](https://swacziarg.github.io/trace-grid-memory/)
 - [NexusPoint](https://github.com/swacziarg/NexusPoint) has you rank five real headlines tied to the same outcome. It uses historical prediction-market data to show how much the odds shifted around each headline. [Play an archived puzzle](https://nexuspoint.lol/?daily=2026-09-17-dodgers-repeat-2025)
 - [GazeTrack](https://github.com/swacziarg/GazeTrack) is a website usability experiment centered on eye tracking. Its opt-in mode estimates which parts of a page someone looks at using just a webcam.
