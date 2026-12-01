@@ -1,13 +1,14 @@
 I'm Simon, a CS student at UW–Madison. I like building things, data, and climbing.
 
-I built and launched [Shotz](https://shotzapp.app/), an iPhone app people used to log GLP-1 injections and set dose reminders.
+I built [Shotz](https://shotzapp.app/), an iPhone app for tracking GLP-1 injections.\
+It started as a prototype and ended up on the App Store, where people used it.
 
 **A few things I've built**
 
-- [Trace](https://github.com/swacziarg/trace-grid-memory) is a browser game inspired by how grid cells encode location. Walk a route through a maze, then use landmarks and simulated firing patterns to retrace it after the board rotates. [Play Trace](https://swacziarg.github.io/trace-grid-memory/)
-- [NexusPoint](https://github.com/swacziarg/NexusPoint) gives you five real headlines to rank, then shows how prediction-market odds actually changed around each one. [Play an archived puzzle](https://nexuspoint.lol/?daily=2026-09-17-dodgers-repeat-2025)
-- [GazeTrack](https://github.com/swacziarg/GazeTrack) is a website usability experiment. Its camera-free demo uses simulated gaze and clicks to show what a study report can tell you about which parts of a page got attention.
-- [Substack Analysis](https://github.com/swacziarg/SubstackanalysisApp) is a prototype for pulling claims out of writers' archives, comparing them by topic, and finding the passages behind them.
+- [Trace](https://github.com/swacziarg/trace-grid-memory) is a browser game inspired by how grid cells encode location. Walk a route through a maze, then use landmarks and simulated neural firing patterns to retrace it after the board rotates. [Play Trace](https://swacziarg.github.io/trace-grid-memory/)
+- [NexusPoint](https://github.com/swacziarg/NexusPoint) has you rank five real headlines tied to the same outcome. It uses historical prediction-market data to show how much the odds shifted around each headline. [Play an archived puzzle](https://nexuspoint.lol/?daily=2026-09-17-dodgers-repeat-2025)
+- [GazeTrack](https://github.com/swacziarg/GazeTrack) is a website usability experiment centered on eye tracking. Its opt-in mode estimates which parts of a page someone looks at using just a webcam.
+- [Substack Analysis](https://github.com/swacziarg/SubstackanalysisApp) is a prototype that pulls claims from writers' archives, compares them by topic, and flags places where writers might disagree.
 
 **Things I'm exploring**
 
