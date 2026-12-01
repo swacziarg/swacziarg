@@ -1,6 +1,6 @@
 I'm Simon, a CS student at UW–Madison. I like building things, data, and climbing.
 
-**On my mind**
+**Things I'm exploring**
 
 - A crawler that watches Reels and TikToks to spot trends before they blow up.
 - Exploring adversarial AI and SEO as ways to protect people's privacy and make their digital footprints harder to track.
