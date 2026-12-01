@@ -1,8 +1,8 @@
 I'm Simon, a CS student at UW–Madison. I like building things, data, and climbing.
 
-**Things I'm interested in working on:**
+**Things I want to work on:**
 
-- **Social media:** Building a crawler to see how opinions and sentiment change over time.
-- **[Bond Vigilante Index](https://github.com/swacziarg/BVI):** Finishing a project that tracks sentiment around government debt and fiscal policy.
-- **Digital privacy:** Exploring ways to make personal information harder for automated crawlers to collect.
-- **Philosophy of mind:** I'm interested in grid cells and cognitive maps, Plato’s Key and whether understanding requires firsthand experience, and how biological and artificial systems come to represent things in the first place.
+- A crawler that watches Reels and TikToks to spot trends before they blow up.
+- Finishing my [Bond Vigilante Index](https://github.com/swacziarg/BVI) to see if influential macro thinkers can offer signals before markets react.
+- Exploring adversarial AI and SEO as ways to protect people's privacy and make their digital footprints harder to track.
+- Philosophy of mind, especially cognitive maps and what it means for a brain or a machine to understand something.
