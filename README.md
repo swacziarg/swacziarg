@@ -1,6 +1,6 @@
 I'm Simon, a CS student at UW–Madison. I like building things, data, and climbing.
 
-I built and launched [Shotz](https://apps.apple.com/us/app/shotz-glp-1-dose-tracker/id6764775464), an iPhone app people used to log GLP-1 injections and set dose reminders.
+I built and launched [Shotz](https://shotzapp.app/), an iPhone app people used to log GLP-1 injections and set dose reminders.
 
 **A few things I've built**
 
@@ -11,6 +11,7 @@ I built and launched [Shotz](https://apps.apple.com/us/app/shotz-glp-1-dose-trac
 
 **Things I'm exploring**
 
-- Cognitive maps and the philosophy of mind. What does it mean for a brain or a machine to understand something?
-- Whether a crawler could spot trends on Reels and TikTok before they blow up, and whether adversarial AI or SEO could help people make their digital footprints harder to track.
-- When I have time, I'd like to get back to the [Bond Vigilante Index](https://github.com/swacziarg/BVI), an old bond sentiment experiment. I'm curious whether macro commentary can offer signals before markets react.
+- A crawler that watches Reels and TikToks to spot trends before they blow up.
+- Exploring adversarial AI and SEO as ways to protect people's privacy and make their digital footprints harder to track.
+- Philosophy of mind, especially cognitive maps and what it means for a brain or a machine to understand something.
+- Getting back to my [Bond Vigilante Index](https://github.com/swacziarg/BVI) when I have time, to see if influential macro thinkers can offer signals before markets react.
