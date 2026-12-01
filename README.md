@@ -1,6 +1,6 @@
 I'm Simon, a CS student at UW–Madison. I like building things, data, and climbing.
 
-**Things I want to work on:**
+**Currently exploring**
 
 - A crawler that watches Reels and TikToks to spot trends before they blow up.
 - Finishing my [Bond Vigilante Index](https://github.com/swacziarg/BVI) to see if influential macro thinkers can offer signals before markets react.
